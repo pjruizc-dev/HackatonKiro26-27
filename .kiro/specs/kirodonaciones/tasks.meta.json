@@ -121,6 +121,16 @@
         "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
         "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
         "timestamp": 1797328099608
+      },
+      {
+        "executionId": "1b43b5b4-0c51-486d-9287-5b4da79f2e3e",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797333019413
+      },
+      {
+        "executionId": "1b43b5b4-0c51-486d-9287-5b4da79f2e3e",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797333083812
       }
     ],
     "3.2 Implementar `FichaEntidad`": [

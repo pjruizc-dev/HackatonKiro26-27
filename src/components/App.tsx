@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState, type ComponentType, type ReactNode } 
 import { Building2, Calculator, FileCheck2, FileSpreadsheet, HandCoins, Home, Users } from 'lucide-react';
 import { Certificados, VistaDonaciones } from './Certificados';
 import { iniciarBD, suscribirErrores } from '../services/db';
+import { vistaDesdeHash } from '../services/navegacion';
 import { Layout, type ItemNavegacion } from './Layout';
 import { CalculoFiscal } from './CalculoFiscal';
 import { Donantes } from './Donantes';
@@ -36,10 +37,30 @@ const VISTAS: Vista[] = [
   { id: 'privacidad', etiqueta: 'Política de Privacidad', icono: null, componente: VistaPrivacidad, enMenu: false },
 ];
 
+const IDS_VISTAS = VISTAS.map((v) => v.id);
+
 type Estado = 'cargando' | 'listo' | 'error';
 
 export function App() {
-  const [vistaId, setVistaId] = useState('inicio');
+  const [vistaId, setVistaId] = useState(() => vistaDesdeHash(window.location.hash, IDS_VISTAS, 'inicio'));
+
+  // Única función de navegación (menú y pie): actualiza el hash y la vista.
+  const navegar = useCallback((id: string) => {
+    if (!IDS_VISTAS.includes(id)) return;
+    setVistaId(id);
+    if (window.location.hash !== `#${id}`) window.location.hash = id;
+  }, []);
+
+  // Atrás/Adelante o edición de la URL.
+  useEffect(() => {
+    const alCambiarHash = () => {
+      const hash = window.location.hash;
+      if (hash === '#contenido-principal') return;
+      setVistaId(vistaDesdeHash(hash, IDS_VISTAS, 'inicio'));
+    };
+    window.addEventListener('hashchange', alCambiarHash);
+    return () => window.removeEventListener('hashchange', alCambiarHash);
+  }, []);
   const [estado, setEstado] = useState<Estado>('cargando');
   const [errores, setErrores] = useState<string[]>([]);
 
@@ -72,7 +93,7 @@ export function App() {
   const Actual = (VISTAS.find((v) => v.id === vistaId) ?? VISTAS[0]).componente;
 
   return (
-    <Layout items={items} vistaActual={vistaId} onNavegar={setVistaId}>
+    <Layout items={items} vistaActual={vistaId} onNavegar={navegar}>
       {errores.length > 0 && (
         <div role="alert" className="mb-4 rounded border-2 border-red-800 bg-red-50 p-4 text-red-900">
           {errores.map((m) => (
