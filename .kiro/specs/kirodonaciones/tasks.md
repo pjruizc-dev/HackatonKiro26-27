@@ -226,7 +226,7 @@ Implementación en TypeScript (frontend) y Node ESM (`.mjs`) para los scripts, c
     - Bloqueo por falta de dato o entidad no acogida, deducción IRPF (por ejemplo 1000 € sin recurrencia = 200 + 300 = 500 €; con recurrencia = 200 + 337,50 = 537,50 €), deducción IS 40 % y 50 %, recurrencia con 3 ejercicios consecutivos y total del Modelo 182 con datos sintéticos
     - _Requirements: 11.7, 11.8, 14.2, 14.3, 14.4, 14.5, 15.1, 15.5_
 
-- [-] 14. Checkpoint final
+- [x] 14. Checkpoint final
   - Ejecutar `npm run test` (solo tests unitarios), `npm run build` y `npm run generar-db`, y revisar con el usuario cualquier duda abierta.
 
 ## Task Dependency Graph
