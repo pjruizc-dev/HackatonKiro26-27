@@ -1,13 +1,201 @@
 @import "tailwindcss";
 
-/* Respeto a la preferencia de movimiento reducido */
+/* Base: tamaño de texto controlado por html { font-size } (preferencias.ts); todo en rem */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Mobile-first 320 px: sin desbordamiento horizontal */
+:where(main, header, footer, nav, section, article, div, form, fieldset, li, td, th, p, h1, h2, h3, h4, label, dd, dt) {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+:where(img, svg, video, canvas) {
+  max-width: 100%;
+  height: auto;
+}
+
+:where(table) {
+  max-width: 100%;
+}
+
+:where(input, select, textarea) {
+  max-width: 100%;
+  min-width: 0;
+}
+
+fieldset {
+  min-width: 0;
+}
+
+/* Foco visible global */
+:focus-visible {
+  outline: 3px solid #1e3a8a;
+  outline-offset: 3px;
+}
+
+/* Objetivos táctiles mínimos 44x44 px (2.75rem) */
+:where(button, [role="button"], nav a, a.boton, input[type="submit"], input[type="button"]) {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+:where(input[type="checkbox"], input[type="radio"]) {
+  width: 1.5rem;
+  height: 1.5rem;
+  flex-shrink: 0;
+  margin: 0.625rem; /* área clicable total ≥ 44 px */
+}
+
+:where(label:has(> input[type="checkbox"]), label:has(> input[type="radio"])) {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Movimiento reducido */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
+    animation: none !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
+    transition: none !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* Tema de alto contraste: fondo negro, texto blanco, acentos amarillos (≥ 7:1) */
+html.alto-contraste {
+  color-scheme: dark;
+  background: #000;
+  color: #fff;
+}
+
+.alto-contraste body,
+.alto-contraste main,
+.alto-contraste header,
+.alto-contraste footer,
+.alto-contraste nav,
+.alto-contraste section,
+.alto-contraste article,
+.alto-contraste aside,
+.alto-contraste form,
+.alto-contraste fieldset,
+.alto-contraste dialog,
+.alto-contraste details,
+.alto-contraste [class*="bg-"]:not(button):not(a):not(input):not(select):not(textarea) {
+  background-color: #000 !important;
+  color: #fff !important;
+  border-color: #fff !important;
+}
+
+.alto-contraste h1,
+.alto-contraste h2,
+.alto-contraste h3,
+.alto-contraste h4,
+.alto-contraste p,
+.alto-contraste li,
+.alto-contraste label,
+.alto-contraste legend,
+.alto-contraste span,
+.alto-contraste dt,
+.alto-contraste dd,
+.alto-contraste div,
+.alto-contraste small {
+  color: #fff !important;
+}
+
+.alto-contraste a {
+  color: #ffff00 !important;
+  text-decoration: underline;
+  background-color: transparent !important;
+}
+
+.alto-contraste a:visited {
+  color: #ffd966 !important;
+}
+
+.alto-contraste button,
+.alto-contraste [role="button"] {
+  background-color: #000 !important;
+  color: #ffff00 !important;
+  border: 2px solid #ffff00 !important;
+  --tw-ring-color: #ffff00 !important;
+}
+
+.alto-contraste button:hover:not(:disabled),
+.alto-contraste [role="button"]:hover,
+.alto-contraste button[aria-pressed="true"],
+.alto-contraste a[aria-current="page"],
+.alto-contraste button[aria-current="page"] {
+  background-color: #ffff00 !important;
+  color: #000 !important;
+}
+
+.alto-contraste button:disabled {
+  color: #cccccc !important;
+  border-color: #cccccc !important;
+  opacity: 1 !important;
+}
+
+.alto-contraste input,
+.alto-contraste select,
+.alto-contraste textarea {
+  background-color: #000 !important;
+  color: #fff !important;
+  border: 2px solid #fff !important;
+}
+
+.alto-contraste input::placeholder,
+.alto-contraste textarea::placeholder {
+  color: #d9d9d9 !important;
+}
+
+.alto-contraste input[type="checkbox"],
+.alto-contraste input[type="radio"] {
+  accent-color: #ffff00;
+}
+
+.alto-contraste [aria-invalid="true"] {
+  border-color: #ffff00 !important;
+  border-style: dashed !important;
+}
+
+.alto-contraste [role="alert"],
+.alto-contraste [role="status"] {
+  border: 2px solid #ffff00;
+}
+
+.alto-contraste table,
+.alto-contraste th,
+.alto-contraste td,
+.alto-contraste tr {
+  background-color: #000 !important;
+  color: #fff !important;
+  border: 1px solid #fff !important;
+}
+
+.alto-contraste th {
+  color: #ffff00 !important;
+}
+
+.alto-contraste hr {
+  border-color: #fff !important;
+}
+
+.alto-contraste :focus-visible {
+  outline: 3px solid #ffff00;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #000;
 }

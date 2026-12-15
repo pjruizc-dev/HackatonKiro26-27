@@ -1,5 +1,6 @@
 import { useEffect, useRef, type ReactNode } from 'react';
 import { PieLegal } from './PieLegal';
+import { ControlesAccesibilidad } from './ControlesAccesibilidad';
 
 export interface ItemNavegacion {
   id: string;
@@ -46,6 +47,7 @@ export function Layout({ items, vistaActual, onNavegar, children }: LayoutProps)
       <header className="border-b border-slate-300 bg-slate-100 px-4 py-3">
         <div className="mx-auto max-w-5xl">
           <p className="text-xl font-bold">KiroDonaciones</p>
+          <ControlesAccesibilidad />
           <nav aria-label="Principal" className="mt-2">
             <ul className="flex flex-wrap gap-2">
               {items.map((item) => {

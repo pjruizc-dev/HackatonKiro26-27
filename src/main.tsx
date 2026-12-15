@@ -2,7 +2,9 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import './estilos.css';
 import { App } from './components/App';
+import { iniciarPreferencias } from './services/preferencias';
 
+iniciarPreferencias();
 
 const raiz = document.getElementById('root');
 if (!raiz) {

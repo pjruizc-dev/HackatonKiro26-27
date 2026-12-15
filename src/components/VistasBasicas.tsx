@@ -1,4 +1,5 @@
 import { Database } from 'lucide-react';
+import { TextoAvisoLegal, TextoPrivacidad } from './TextosLegales';
 
 const H1 = 'mb-4 text-2xl font-bold';
 
@@ -8,49 +9,36 @@ export function VistaInicio() {
       <h1 id="titulo-inicio" className={H1}>
         Bienvenida a KiroDonaciones
       </h1>
-      <p className="mb-4 max-w-prose text-lg">
-        Esta aplicación ayuda a una entidad sin ánimo de lucro a registrar donaciones. También
-        permite emitir certificados fiscales.
-      </p>
       <p
-        className="flex max-w-prose items-start gap-3 rounded border-2 border-blue-900 bg-blue-50 p-4"
+        className="mb-6 flex max-w-prose items-start gap-3 rounded border-2 border-blue-900 bg-blue-50 p-4 text-lg text-blue-950"
         role="note"
       >
         <Database aria-hidden="true" className="mt-0.5 size-6 shrink-0 text-blue-900" />
         <span>
           <strong>Datos 100 % sintéticos.</strong> Todos los nombres, NIF y direcciones son
-          inventados. No corresponden a personas reales.
+          inventados. No hay personas reales ni NIF reales en esta aplicación.
         </span>
       </p>
+      <p className="mb-3 max-w-prose text-lg">
+        Esta aplicación ayuda a una entidad sin ánimo de lucro a gestionar sus donaciones. Con ella
+        puedes:
+      </p>
+      <ul className="max-w-prose list-disc space-y-1 pl-6 text-lg">
+        <li>Ver y editar la ficha de la entidad.</li>
+        <li>Dar de alta, listar, exportar y borrar donantes.</li>
+        <li>Registrar y consultar donaciones.</li>
+        <li>Emitir certificados de donación.</li>
+        <li>Probar el simulador fiscal.</li>
+        <li>Consultar la información del Modelo 182.</li>
+      </ul>
     </section>
   );
 }
 
 export function VistaAvisoLegal() {
-  return (
-    <section aria-labelledby="titulo-aviso">
-      <h1 id="titulo-aviso" className={H1}>
-        Aviso Legal
-      </h1>
-      <p className="max-w-prose">
-        Este texto es orientativo y pertenece a un prototipo. No tiene validez legal. El contenido
-        definitivo se añadirá más adelante.
-      </p>
-    </section>
-  );
+  return <TextoAvisoLegal />;
 }
 
 export function VistaPrivacidad() {
-  return (
-    <section aria-labelledby="titulo-privacidad">
-      <h1 id="titulo-privacidad" className={H1}>
-        Política de Privacidad
-      </h1>
-      <p className="max-w-prose">
-        Este texto es orientativo y pertenece a un prototipo. No tiene validez legal. Los datos son
-        sintéticos y se guardan solo en este navegador. El contenido definitivo se añadirá más
-        adelante.
-      </p>
-    </section>
-  );
+  return <TextoPrivacidad />;
 }

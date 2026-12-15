@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useState, type ComponentType, type ReactNode } from 'react';
-import { Building2, FileCheck2, HandCoins, Home, Users } from 'lucide-react';
+import { Building2, Calculator, FileCheck2, FileSpreadsheet, HandCoins, Home, Users } from 'lucide-react';
 import { Certificados, VistaDonaciones } from './Certificados';
 import { iniciarBD, suscribirErrores } from '../services/db';
 import { Layout, type ItemNavegacion } from './Layout';
+import { CalculoFiscal } from './CalculoFiscal';
 import { Donantes } from './Donantes';
 import { FichaEntidad } from './FichaEntidad';
+import { Modelo182 } from './Modelo182';
 import { VistaAvisoLegal, VistaInicio, VistaPrivacidad } from './VistasBasicas';
 
 interface Vista {
@@ -28,6 +30,8 @@ const VISTAS: Vista[] = [
   { id: 'donantes', etiqueta: 'Donantes', icono: icono(Users), componente: Donantes, enMenu: true },
   { id: 'donaciones', etiqueta: 'Donaciones', icono: icono(HandCoins), componente: VistaDonaciones, enMenu: true },
   { id: 'certificados', etiqueta: 'Certificados', icono: icono(FileCheck2), componente: Certificados, enMenu: true },
+  { id: 'simulador-fiscal', etiqueta: 'Simulador fiscal', icono: icono(Calculator), componente: CalculoFiscal, enMenu: true },
+  { id: 'modelo-182', etiqueta: 'Modelo 182', icono: icono(FileSpreadsheet), componente: Modelo182, enMenu: true },
   { id: 'aviso-legal', etiqueta: 'Aviso Legal', icono: null, componente: VistaAvisoLegal, enMenu: false },
   { id: 'privacidad', etiqueta: 'Política de Privacidad', icono: null, componente: VistaPrivacidad, enMenu: false },
 ];

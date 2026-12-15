@@ -270,6 +270,154 @@
         "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
         "timestamp": 1797328869475
       }
+    ],
+    "8.1 Crear `parametros-fiscales.ts`": [
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329203690
+      },
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329340481
+      }
+    ],
+    "10.1 Implementar `preferencias.ts`": [
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329207607
+      },
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329341180
+      }
+    ],
+    "11.1 Crear Aviso Legal y Política de Privacidad": [
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329213906
+      },
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329341386
+      }
+    ],
+    "8.2 Implementar `fiscal.ts`": [
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329350143
+      },
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329590082
+      }
+    ],
+    "10.2 Implementar `ControlesAccesibilidad`": [
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329355772
+      },
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329590409
+      }
+    ],
+    "11.2 Mostrar el aviso de datos 100 % sintéticos en la pantalla de inicio": [
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329359655
+      },
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329591102
+      }
+    ],
+    "11. FASE 3 — Textos legales y aviso de datos sintéticos": [
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329591146
+      }
+    ],
+    "8.5 Implementar la interfaz de cálculo fiscal": [
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329599662
+      },
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329689773
+      }
+    ],
+    "9.1 Implementar `modelo182.ts`": [
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329605312
+      },
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329690423
+      }
+    ],
+    "10.3 Aplicar estilos accesibles y responsive": [
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329611492
+      },
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329690915
+      }
+    ],
+    "8. FASE 2 — Cálculo de deducciones y recurrencia": [
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329689820
+      }
+    ],
+    "10. FASE 3 — Accesibilidad y diseño responsive": [
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329690954
+      }
+    ],
+    "9.4 Implementar la interfaz del Modelo 182": [
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329697086
+      },
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329737877
+      }
+    ],
+    "9. FASE 2 — Borrador del Modelo 182": [
+      {
+        "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797329737955
+      }
     ]
   }
 }

@@ -150,11 +150,11 @@ Implementación en TypeScript (frontend) y Node ESM (`.mjs`) para los scripts, c
 - [x] 7. Checkpoint de la Fase 1
   - Comprobar que `npm run generar-db` y `npm run build` funcionan y que el flujo entidad, donante, donación y certificado imprimible funciona de extremo a extremo. Preguntar al usuario si hay dudas.
 
-- [ ] 8. FASE 2 — Cálculo de deducciones y recurrencia
-  - [ ] 8.1 Crear `parametros-fiscales.ts`
+- [x] 8. FASE 2 — Cálculo de deducciones y recurrencia
+  - [x] 8.1 Crear `parametros-fiscales.ts`
     - Tabla por ejercicio (2024, 2025, 2026): IRPF 80 % hasta 250 €, 40 % el resto, 45 % el resto con recurrencia; IS 40 % y 50 % con recurrencia
     - _Requirements: 14.1, 14.7_
-  - [ ] 8.2 Implementar `fiscal.ts`
+  - [x] 8.2 Implementar `fiscal.ts`
     - `esRecurrente` (importes en `e-2`, `e-1` y `e`, cada uno igual o superior al anterior) y `calcularDeduccion` con desglose, redondeo a dos decimales y límite `[0, importe]`; error en español si faltan parámetros
     - _Requirements: 14.2, 14.3, 14.4, 14.5, 14.7, 14.8_
   - [ ]* 8.3 Escribir prueba de propiedad de recurrencia
@@ -163,12 +163,12 @@ Implementación en TypeScript (frontend) y Node ESM (`.mjs`) para los scripts, c
   - [ ]* 8.4 Escribir prueba de propiedad de deducción
     - **Property 19: Deducción fiscal**
     - **Validates: Requirements 14.2, 14.3, 14.4, 14.8**
-  - [ ] 8.5 Implementar la interfaz de cálculo fiscal
+  - [x] 8.5 Implementar la interfaz de cálculo fiscal
     - Mostrar importe, tramos, porcentaje, deducción y aviso de que es orientativo
     - _Requirements: 14.6_
 
-- [ ] 9. FASE 2 — Borrador del Modelo 182
-  - [ ] 9.1 Implementar `modelo182.ts`
+- [x] 9. FASE 2 — Borrador del Modelo 182
+  - [x] 9.1 Implementar `modelo182.ts`
     - `generarModelo182` agrupa por donante y ejercicio con NIF, nombre, importe, porcentaje e indicador de recurrencia; `exportarModelo182Csv` con escape de fórmulas y comillas
     - _Requirements: 15.1, 15.2, 15.3, 15.4, 15.5_
   - [ ]* 9.2 Escribir prueba de propiedad de coherencia
@@ -177,29 +177,29 @@ Implementación en TypeScript (frontend) y Node ESM (`.mjs`) para los scripts, c
   - [ ]* 9.3 Escribir prueba de propiedad del CSV
     - **Property 21: Exportación CSV segura**
     - **Validates: Requirements 15.4**
-  - [ ] 9.4 Implementar la interfaz del Modelo 182
+  - [x] 9.4 Implementar la interfaz del Modelo 182
     - Selector de ejercicio, tabla, total, descarga del borrador y aviso de que es orientativo
     - _Requirements: 15.4, 15.6_
 
-- [ ] 10. FASE 3 — Accesibilidad y diseño responsive
-  - [ ] 10.1 Implementar `preferencias.ts`
+- [x] 10. FASE 3 — Accesibilidad y diseño responsive
+  - [x] 10.1 Implementar `preferencias.ts`
     - Persistir alto contraste y escala de texto en `localStorage`; `leerEnVozAlta` con `speechSynthesis` en español y detección de disponibilidad
     - _Requirements: 16.11, 16.12, 16.13, 16.14_
-  - [ ] 10.2 Implementar `ControlesAccesibilidad`
+  - [x] 10.2 Implementar `ControlesAccesibilidad`
     - Conmutador de alto contraste, selector de tamaño de texto (compatible con zoom 200 %) y botón Leer en voz alta desactivado con explicación si no hay soporte
     - _Requirements: 16.11, 16.12, 16.13, 16.14_
-  - [ ] 10.3 Aplicar estilos accesibles y responsive
+  - [x] 10.3 Aplicar estilos accesibles y responsive
     - Foco visible de alto contraste, contraste 4.5:1 y 3:1, objetivos de 44x44 px, mobile-first desde 320 px, `motion-reduce`, textos en lectura fácil, `alt` y `aria-hidden` en iconos
     - _Requirements: 16.3, 16.4, 16.7, 16.8, 16.9, 16.15, 16.16_
   - [ ]* 10.4 Escribir pruebas de accesibilidad
     - jest-axe sobre cada vista, jerarquía de encabezados, enlace de salto, persistencia de preferencias y voz con `speechSynthesis` simulado
     - _Requirements: 16.1, 16.2, 16.5, 16.6, 16.7, 16.11, 16.12, 16.13, 16.14_
 
-- [ ] 11. FASE 3 — Textos legales y aviso de datos sintéticos
-  - [ ] 11.1 Crear Aviso Legal y Política de Privacidad
+- [x] 11. FASE 3 — Textos legales y aviso de datos sintéticos
+  - [x] 11.1 Crear Aviso Legal y Política de Privacidad
     - Textos orientativos del prototipo, accesibles desde el pie en todas las vistas
     - _Requirements: 17.1, 17.2, 17.3_
-  - [ ] 11.2 Mostrar el aviso de datos 100 % sintéticos en la pantalla de inicio
+  - [x] 11.2 Mostrar el aviso de datos 100 % sintéticos en la pantalla de inicio
     - _Requirements: 17.4_
   - [ ]* 11.3 Escribir pruebas de componentes del pie y de los textos legales
     - _Requirements: 17.1, 17.2, 17.3, 17.4_
