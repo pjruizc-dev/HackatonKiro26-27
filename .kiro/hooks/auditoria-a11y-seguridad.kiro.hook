@@ -1,0 +1,14 @@
+﻿{
+  "enabled": true,
+  "name": "Auditoría WCAG 2.1 AA, Seguridad y RGPD",
+  "description": "Revisa componentes React editados para asegurar accesibilidad, ausencia de XSS y cumplimiento RGPD.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["src/components/**/*.tsx"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Audita el componente editado contra .kiro/steering/accesibilidad-responsive.md, .kiro/steering/rgpd-y-datos.md y .kiro/steering/seguridad-y-arquitectura.md: comprueba labels asociados, foco visible, contraste, responsive desde 320px, ausencia de dangerouslySetInnerHTML y casilla RGPD sin marcar si es un formulario."
+  }
+}

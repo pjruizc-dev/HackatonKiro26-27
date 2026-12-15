@@ -1,0 +1,178 @@
+{
+  "entidad": {
+    "denominacion": "Asociación Ficticia Luna de Papel",
+    "nif": "G12345674",
+    "domicilio": "Calle Imaginaria 1, 00000 Villaficción (Datos sintéticos)",
+    "acogida_ley_49": true
+  },
+  "donantes": [
+    {
+      "id": 1,
+      "tipo": "FISICA",
+      "nombre": "Ana Ejemplo Inventada",
+      "nif": "12345678Z",
+      "domicilio": "Calle Ficticia 2, 1ºA, 00001 Ciudad Inventada",
+      "consentimiento_fecha": "2024-01-10T10:00:00.000Z",
+      "version_privacidad": "v1.0"
+    },
+    {
+      "id": 2,
+      "tipo": "FISICA",
+      "nombre": "Beto Muestra Ficticio",
+      "nif": "23456789D",
+      "domicilio": "Avenida Imaginaria 3, 00002 Villa Falsa",
+      "consentimiento_fecha": "2024-02-15T11:30:00.000Z",
+      "version_privacidad": "v1.0"
+    },
+    {
+      "id": 3,
+      "tipo": "FISICA",
+      "nombre": "Carla Prueba Sintética",
+      "nif": "X1234567L",
+      "domicilio": "Plaza de Mentira 4, 00003 Pueblo Irreal",
+      "consentimiento_fecha": "2024-03-05T09:15:00.000Z",
+      "version_privacidad": "v1.0"
+    },
+    {
+      "id": 4,
+      "tipo": "JURIDICA",
+      "nombre": "Panadería Ficticia Sol de Mentira S.L.",
+      "nif": "B76543214",
+      "domicilio": "Polígono Inventado, nave 5, 00004 Ciudad Falsa",
+      "consentimiento_fecha": "2024-01-20T12:00:00.000Z",
+      "version_privacidad": "v1.0"
+    },
+    {
+      "id": 5,
+      "tipo": "JURIDICA",
+      "nombre": "Talleres Imaginarios Estrella de Papel S.A.",
+      "nif": "A23456783",
+      "domicilio": "Calle del Ejemplo 6, 00005 Villaficción",
+      "consentimiento_fecha": "2024-04-01T08:45:00.000Z",
+      "version_privacidad": "v1.0"
+    },
+    {
+      "id": 6,
+      "tipo": "FISICA",
+      "nombre": "Darío Dato Ficticio",
+      "nif": "34567890V",
+      "domicilio": "Camino Sintético 7, 00006 Pueblo Irreal",
+      "consentimiento_fecha": "2025-05-12T16:20:00.000Z",
+      "version_privacidad": "v1.0"
+    }
+  ],
+  "donaciones": [
+    {
+      "id": 1,
+      "donante_id": 1,
+      "fecha": "2024-03-10",
+      "importe": 100,
+      "forma_pago": "transferencia",
+      "destino": "Programa de ayuda alimentaria"
+    },
+    {
+      "id": 2,
+      "donante_id": 2,
+      "fecha": "2024-05-05",
+      "importe": 300,
+      "forma_pago": "tarjeta",
+      "destino": "Apoyo escolar"
+    },
+    {
+      "id": 3,
+      "donante_id": 4,
+      "fecha": "2024-06-20",
+      "importe": 1000,
+      "forma_pago": "transferencia",
+      "destino": "Programa de ayuda alimentaria"
+    },
+    {
+      "id": 4,
+      "donante_id": 3,
+      "fecha": "2024-09-15",
+      "importe": 80,
+      "forma_pago": "bizum",
+      "destino": "Apoyo escolar"
+    },
+    {
+      "id": 5,
+      "donante_id": 1,
+      "fecha": "2025-03-12",
+      "importe": 150,
+      "forma_pago": "transferencia",
+      "destino": "Programa de ayuda alimentaria"
+    },
+    {
+      "id": 6,
+      "donante_id": 2,
+      "fecha": "2025-05-06",
+      "importe": 200,
+      "forma_pago": "tarjeta",
+      "destino": "Apoyo escolar"
+    },
+    {
+      "id": 7,
+      "donante_id": 4,
+      "fecha": "2025-06-18",
+      "importe": 1500.5,
+      "forma_pago": "transferencia",
+      "destino": "Programa de ayuda alimentaria"
+    },
+    {
+      "id": 8,
+      "donante_id": 5,
+      "fecha": "2025-11-20",
+      "importe": 2500,
+      "forma_pago": "transferencia",
+      "destino": "Campaña de invierno"
+    },
+    {
+      "id": 9,
+      "donante_id": 6,
+      "fecha": "2025-12-01",
+      "importe": 50,
+      "forma_pago": "efectivo",
+      "destino": "Campaña de invierno"
+    },
+    {
+      "id": 10,
+      "donante_id": 1,
+      "fecha": "2026-03-11",
+      "importe": 200,
+      "forma_pago": "transferencia",
+      "destino": "Programa de ayuda alimentaria"
+    },
+    {
+      "id": 11,
+      "donante_id": 2,
+      "fecha": "2026-05-04",
+      "importe": 100,
+      "forma_pago": "tarjeta",
+      "destino": "Apoyo escolar"
+    },
+    {
+      "id": 12,
+      "donante_id": 4,
+      "fecha": "2026-06-17",
+      "importe": 2000,
+      "forma_pago": "transferencia",
+      "destino": "Programa de ayuda alimentaria"
+    },
+    {
+      "id": 13,
+      "donante_id": 3,
+      "fecha": "2026-09-14",
+      "importe": 120.75,
+      "forma_pago": "bizum",
+      "destino": "Apoyo escolar"
+    },
+    {
+      "id": 14,
+      "donante_id": 5,
+      "fecha": "2026-11-19",
+      "importe": 2500,
+      "forma_pago": "transferencia",
+      "destino": "Campaña de invierno"
+    }
+  ]
+}

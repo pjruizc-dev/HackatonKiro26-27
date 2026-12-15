@@ -1,0 +1,50 @@
+{
+  "name": "hackatonkiro26-27",
+  "version": "1.0.0",
+  "description": "<p align=\"center\">\r   <img src=\"images/aws-logo.png\" alt=\"Logotipo de AWS\" height=\"60\">\r   &nbsp;&nbsp;&nbsp;&nbsp;\r   <img src=\"images/cfp-logo.png\" alt=\"Logotipo de Campus Digital FP\" height=\"60\">\r   &nbsp;&nbsp;&nbsp;&nbsp;\r   <img src=\"images/apser-logo.png\" alt=\"Logotipo de Apser\" height=\"60\">\r </p>",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "vitest --run",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "generar-db": "node src/scripts/generar-sqlite.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pjruizc-dev/HackatonKiro26-27.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/pjruizc-dev/HackatonKiro26-27/issues"
+  },
+  "homepage": "https://github.com/pjruizc-dev/HackatonKiro26-27#readme",
+  "dependencies": {
+    "jspdf": "^4.2.1",
+    "lucide-react": "^1.92.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sql.js": "^1.17.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/jest-axe": "^3.5.9",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jest-axe": "^11.0.0",
+    "jsdom": "^31.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
+  }
+}

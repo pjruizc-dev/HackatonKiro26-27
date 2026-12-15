@@ -1,0 +1,10 @@
+﻿{
+  "mcpServers": {
+    "kirodonaciones-sqlite": {
+      "command": "node",
+      "args": ["src/scripts/mcp-sqlite-server.mjs"],
+      "disabled": false,
+      "autoApprove": ["resumen_donaciones", "listar_donantes"]
+    }
+  }
+}

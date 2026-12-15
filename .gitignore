@@ -1,0 +1,16 @@
+﻿# Dependencias y build
+node_modules/
+dist/
+.vite/
+
+# Seguridad: nunca subir secretos ni credenciales AWS
+.env
+.env.*
+*.pem
+*.key
+aws-credentials*
+
+# Temporales
+.DS_Store
+Thumbs.db
+*.log

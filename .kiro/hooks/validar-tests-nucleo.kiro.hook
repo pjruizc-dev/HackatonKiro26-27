@@ -1,0 +1,15 @@
+﻿{
+  "enabled": true,
+  "name": "Validar tests del núcleo fiscal y SQLite",
+  "description": "Ejecuta los tests unitarios al guardar servicios críticos (SQLite, certificados art. 24 e IRPF).",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["src/services/**/*.ts"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Se ha modificado un servicio crítico. Ejecuta 
+pm test para verificar seguridad de consultas SQLite, validez del certificado art. 24 y cálculo de deducción IRPF. Si algún test falla, propón la corrección."
+  }
+}

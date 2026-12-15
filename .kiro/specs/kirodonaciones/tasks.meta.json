@@ -1,0 +1,275 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Configurar Vite, React, TypeScript y Tailwind": [
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797327559277
+      },
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797327653686
+      }
+    ],
+    "1.2 Crear `data/datos-sinteticos.json`": [
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797327660271
+      },
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797327723760
+      }
+    ],
+    "2.1 Definir tipos en `src/types/`": [
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797327663584
+      },
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797327724102
+      }
+    ],
+    "1.3 Crear `src/scripts/esquema.mjs` y `src/scripts/generar-sqlite.mjs`": [
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797327731065
+      },
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797327884281
+      }
+    ],
+    "2.2 Implementar `validadores.ts` y `enmascarar.ts`": [
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797327734717
+      },
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797327884925
+      }
+    ],
+    "2.6 Implementar `hash.ts`": [
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797327736964
+      },
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797327885360
+      }
+    ],
+    "1.5 Crear `src/scripts/mcp-sqlite-server.mjs`": [
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797327892250
+      },
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328013531
+      }
+    ],
+    "2.8 Implementar `db.ts` con `sql.js`": [
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797327898240
+      },
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328013759
+      }
+    ],
+    "1. FASE 1 — Proyecto, datos sintéticos, generador SQLite y servidor MCP": [
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328013566
+      }
+    ],
+    "2. FASE 1 — Servicios núcleo: tipos, validación, hash y SQLite seguro": [
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328013791
+      }
+    ],
+    "3.1 Crear `Layout` y `PieLegal` base": [
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328027199
+      },
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328099608
+      }
+    ],
+    "3.2 Implementar `FichaEntidad`": [
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328104921
+      },
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328176595
+      }
+    ],
+    "3. FASE 1 — Estructura de la aplicación y ficha de la entidad": [
+      {
+        "executionId": "20103e4d-3463-46d6-a2d6-d5872fecd8bb",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328176648
+      }
+    ],
+    "4.1 Implementar el formulario de alta de donante": [
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328304713
+      },
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328360994
+      }
+    ],
+    "6.1 Implementar `comprobarRequisitosArt24`": [
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328308599
+      },
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328361396
+      }
+    ],
+    "4.2 Implementar el listado de donantes": [
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328369649
+      },
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328477937
+      }
+    ],
+    "5.1 Implementar el formulario y el listado de donaciones": [
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328374945
+      },
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328478622
+      }
+    ],
+    "6.3 Implementar `emitirCertificado`": [
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328379871
+      },
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328479575
+      }
+    ],
+    "6.5 Implementar `generarPdf` con jsPDF": [
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328385143
+      },
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328480053
+      }
+    ],
+    "5. FASE 1 — Registro de donaciones en dinero": [
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328478654
+      }
+    ],
+    "4.3 Implementar los derechos del interesado": [
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328487623
+      },
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328562714
+      }
+    ],
+    "6.6 Implementar la interfaz de certificados": [
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328493238
+      },
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328563217
+      }
+    ],
+    "4. FASE 1 — Gestión de donantes con RGPD": [
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328562748
+      }
+    ],
+    "6. FASE 1 — Certificado individual del art. 24 (imprimible)": [
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328563249
+      }
+    ],
+    "7. Checkpoint de la Fase 1": [
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328570759
+      },
+      {
+        "executionId": "a13b1fd6-0d4f-4951-b139-166d6036a062",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797328869475
+      }
+    ]
+  }
+}
