@@ -204,11 +204,11 @@ Implementación en TypeScript (frontend) y Node ESM (`.mjs`) para los scripts, c
   - [ ]* 11.3 Escribir pruebas de componentes del pie y de los textos legales
     - _Requirements: 17.1, 17.2, 17.3, 17.4_
 
-- [ ] 12. FASE 4 — Despliegue en S3 y comprobaciones de seguridad
-  - [ ] 12.1 Crear `src/scripts/deploy-s3.ps1`
+- [x] 12. FASE 4 — Despliegue en S3 y comprobaciones de seguridad
+  - [x] 12.1 Crear `src/scripts/deploy-s3.ps1`
     - Parámetro `-Bucket` o variable `KIRO_S3_BUCKET`, comprobar `dist/index.html`, ejecutar `aws s3 sync dist/ s3://<bucket> --delete`, errores en español con código distinto de cero, sin secretos
     - _Requirements: 18.1, 18.2, 18.3, 18.4, 18.5_
-  - [ ] 12.2 Documentar el despliegue en `docs/`
+  - [x] 12.2 Documentar el despliegue en `docs/`
     - Política de bucket de solo lectura con `s3:GetObject` y pasos de despliegue
     - _Requirements: 18.6_
   - [ ]* 12.3 Escribir pruebas estáticas de seguridad
@@ -218,15 +218,15 @@ Implementación en TypeScript (frontend) y Node ESM (`.mjs`) para los scripts, c
     - `vite build` genera `dist/index.html`; el script falla sin bucket o sin `dist/`; sincroniza con AWS CLI simulado
     - _Requirements: 1.3, 18.1, 18.2, 18.3_
 
-- [ ] 13. Tests unitarios básicos con Vitest (al final)
-  - [ ] 13.1 Tests unitarios de validación, enmascarado y hash
+- [x] 13. Tests unitarios básicos con Vitest (al final)
+  - [x] 13.1 Tests unitarios de validación, enmascarado y hash
     - NIF/NIE/CIF válidos e inválidos conocidos, fechas imposibles y futuras, importes 0, negativo y con tres decimales, `*****678A`, SHA-256 de un valor conocido y determinismo
     - _Requirements: 6.1, 6.2, 6.3, 6.4, 6.6, 6.7, 8.6, 12.1, 12.2, 12.3_
-  - [ ] 13.2 Tests unitarios de certificado, fiscalidad y Modelo 182
+  - [x] 13.2 Tests unitarios de certificado, fiscalidad y Modelo 182
     - Bloqueo por falta de dato o entidad no acogida, deducción IRPF (por ejemplo 1000 € sin recurrencia = 200 + 300 = 500 €; con recurrencia = 200 + 337,50 = 537,50 €), deducción IS 40 % y 50 %, recurrencia con 3 ejercicios consecutivos y total del Modelo 182 con datos sintéticos
     - _Requirements: 11.7, 11.8, 14.2, 14.3, 14.4, 14.5, 15.1, 15.5_
 
-- [ ] 14. Checkpoint final
+- [-] 14. Checkpoint final
   - Ejecutar `npm run test` (solo tests unitarios), `npm run build` y `npm run generar-db`, y revisar con el usuario cualquier duda abierta.
 
 ## Task Dependency Graph

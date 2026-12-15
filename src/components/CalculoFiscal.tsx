@@ -3,6 +3,7 @@ import { listarDonaciones, listarDonantes } from '../services/db';
 import { enmascararNif } from '../services/enmascarar';
 import { calcularDeduccion, calcularFiscalDonante, importesAnualesDonante } from '../services/fiscal';
 import { EJERCICIOS_DISPONIBLES, obtenerParametros } from '../services/parametros-fiscales';
+import { parsearImporte } from '../services/formato';
 import { validarImporte } from '../services/validadores';
 import type { Tramo } from '../types/fiscal';
 import type { TipoDonante } from '../types/donante';
@@ -116,8 +117,7 @@ export function CalculoFiscal() {
   let resultadoSim: ReturnType<typeof calcularDeduccion> | null = null;
   let importeNum = 0;
   if (importeSim.trim() !== '') {
-    const texto = importeSim.trim().replace(/\./g, '').replace(',', '.');
-    const v = validarImporte(texto === '' ? Number.NaN : Number(texto));
+    const v = validarImporte(parsearImporte(importeSim));
     const p = obtenerParametros(ejSim);
     if (!v.ok) errorSim = v.error;
     else if (!p.ok) errorSim = p.error;

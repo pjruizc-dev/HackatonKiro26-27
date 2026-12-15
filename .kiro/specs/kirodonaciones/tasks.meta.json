@@ -384,6 +384,16 @@
         "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
         "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
         "timestamp": 1797329690915
+      },
+      {
+        "executionId": "c626d0ec-c5fa-4e61-9e04-ecd18dfbfc31",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797330447815
+      },
+      {
+        "executionId": "c626d0ec-c5fa-4e61-9e04-ecd18dfbfc31",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797330519562
       }
     ],
     "8. FASE 2 — Cálculo de deducciones y recurrencia": [
@@ -417,6 +427,85 @@
         "executionId": "a1928b28-4b9d-457c-9a9b-3aa529153755",
         "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
         "timestamp": 1797329737955
+      }
+    ],
+    "12.1 Crear `src/scripts/deploy-s3.ps1`": [
+      {
+        "executionId": "0f364e99-2f2e-4e20-946f-d86377d3536a",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797330079522
+      },
+      {
+        "executionId": "0f364e99-2f2e-4e20-946f-d86377d3536a",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797330278053
+      }
+    ],
+    "12.2 Documentar el despliegue en `docs/`": [
+      {
+        "executionId": "0f364e99-2f2e-4e20-946f-d86377d3536a",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797330089041
+      },
+      {
+        "executionId": "0f364e99-2f2e-4e20-946f-d86377d3536a",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797330278373
+      }
+    ],
+    "13.1 Tests unitarios de validación, enmascarado y hash": [
+      {
+        "executionId": "0f364e99-2f2e-4e20-946f-d86377d3536a",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797330095037
+      },
+      {
+        "executionId": "0f364e99-2f2e-4e20-946f-d86377d3536a",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797330279358
+      }
+    ],
+    "13.2 Tests unitarios de certificado, fiscalidad y Modelo 182": [
+      {
+        "executionId": "0f364e99-2f2e-4e20-946f-d86377d3536a",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797330101407
+      },
+      {
+        "executionId": "0f364e99-2f2e-4e20-946f-d86377d3536a",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797330279691
+      }
+    ],
+    "12. FASE 4 — Despliegue en S3 y comprobaciones de seguridad": [
+      {
+        "executionId": "0f364e99-2f2e-4e20-946f-d86377d3536a",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797330278415
+      }
+    ],
+    "13. Tests unitarios básicos con Vitest (al final)": [
+      {
+        "executionId": "0f364e99-2f2e-4e20-946f-d86377d3536a",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797330279741
+      }
+    ],
+    "14. Checkpoint final": [
+      {
+        "executionId": "0f364e99-2f2e-4e20-946f-d86377d3536a",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797330284922
+      },
+      {
+        "executionId": "0f364e99-2f2e-4e20-946f-d86377d3536a",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797330320492
+      },
+      {
+        "executionId": "9cabdf9b-26bc-4509-afb2-0b8529c2ced1",
+        "chatSessionId": "sess_2ee4fc1c-3f50-4faa-ae2b-d8402e6400fe",
+        "timestamp": 1797330793310
       }
     ]
   }

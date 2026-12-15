@@ -14,7 +14,7 @@ import {
 } from '../services/preferencias';
 
 const FOCO = 'focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-blue-900';
-const BOTON = `inline-flex min-h-11 min-w-11 items-center justify-center gap-2 rounded bg-white px-3 font-medium text-blue-900 ring-1 ring-blue-900 hover:bg-blue-50 disabled:cursor-not-allowed disabled:opacity-60 ${FOCO}`;
+const BOTON = `inline-flex min-h-11 min-w-11 items-center justify-center gap-1.5 rounded bg-white px-2 text-sm font-medium text-blue-900 ring-1 ring-blue-900 hover:bg-blue-50 disabled:cursor-not-allowed disabled:opacity-60 ${FOCO}`;
 const LIMITE_LECTURA = 20000;
 
 export function ControlesAccesibilidad() {
@@ -69,7 +69,7 @@ export function ControlesAccesibilidad() {
     <div
       role="toolbar"
       aria-label="Opciones de accesibilidad"
-      className="mt-2 flex flex-wrap items-center gap-2"
+      className="flex w-full flex-wrap items-center gap-2 rounded-lg border border-slate-300 bg-white p-2 text-sm text-slate-900 md:w-auto md:justify-end"
     >
       <button type="button" aria-pressed={alto} onClick={alternarContraste} className={BOTON}>
         <Contrast aria-hidden="true" className="h-5 w-5" />
@@ -86,7 +86,7 @@ export function ControlesAccesibilidad() {
           <Minus aria-hidden="true" className="h-5 w-5" />
           <span className="sr-only">Reducir texto</span>
         </button>
-        <span className="min-w-11 text-center font-medium">Texto {escala}%</span>
+        <span className="min-w-11 text-center text-sm font-medium">Texto {escala}%</span>
         <button
           type="button"
           onClick={() => paso(1)}
@@ -109,7 +109,7 @@ export function ControlesAccesibilidad() {
         {leyendo ? 'Detener lectura' : 'Leer en voz alta'}
       </button>
       {!voz && (
-        <span className="text-sm">Su navegador no admite la lectura en voz alta.</span>
+        <span className="text-xs">Su navegador no admite la lectura en voz alta.</span>
       )}
 
       <div role="status" className="sr-only">

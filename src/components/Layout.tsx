@@ -46,9 +46,11 @@ export function Layout({ items, vistaActual, onNavegar, children }: LayoutProps)
 
       <header className="border-b border-slate-300 bg-slate-100 px-4 py-3">
         <div className="mx-auto max-w-5xl">
-          <p className="text-xl font-bold">KiroDonaciones</p>
-          <ControlesAccesibilidad />
-          <nav aria-label="Principal" className="mt-2">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <p className="text-xl font-bold">KiroDonaciones</p>
+            <ControlesAccesibilidad />
+          </div>
+          <nav aria-label="Principal" className="mt-3 border-t border-slate-300 pt-3">
             <ul className="flex flex-wrap gap-2">
               {items.map((item) => {
                 const activo = item.id === vistaActual;
@@ -63,7 +65,7 @@ export function Layout({ items, vistaActual, onNavegar, children }: LayoutProps)
                       }}
                       className={`inline-flex min-h-11 min-w-11 items-center gap-2 rounded px-3 font-medium transition-colors motion-reduce:transition-none ${FOCO} ${
                         activo
-                          ? 'bg-blue-900 text-white'
+                          ? 'bg-blue-900 font-bold text-white underline decoration-2 underline-offset-4'
                           : 'bg-white text-blue-900 ring-1 ring-blue-900 hover:bg-blue-50'
                       }`}
                     >

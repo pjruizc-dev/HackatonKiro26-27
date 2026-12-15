@@ -8,6 +8,7 @@ import {
   obtenerEntidad,
 } from '../services/db';
 import { enmascararNif } from '../services/enmascarar';
+import { parsearImporte } from '../services/formato';
 import { validarFechaIso, validarImporte, validarTextoObligatorio } from '../services/validadores';
 import type { Donacion, Donante } from '../types';
 
@@ -33,13 +34,6 @@ function formatearFecha(iso: string): string {
 function hoyIso(): string {
   const h = new Date();
   return `${String(h.getFullYear()).padStart(4, '0')}-${String(h.getMonth() + 1).padStart(2, '0')}-${String(h.getDate()).padStart(2, '0')}`;
-}
-
-/** Convierte "1.234,56", "12,5" o "12.50" a número; NaN si no es un número. */
-function parsearImporte(texto: string): number {
-  let t = texto.trim().replace(/\s|€/g, '');
-  if (t.includes(',')) t = t.replace(/\./g, '').replace(',', '.');
-  return /^\d+(\.\d+)?$/.test(t) ? Number(t) : Number.NaN;
 }
 
 export interface DonacionesProps {

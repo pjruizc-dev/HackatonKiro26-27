@@ -1,6 +1,6 @@
-@import "tailwindcss";
+﻿@import "tailwindcss";
 
-/* Base: tamaño de texto controlado por html { font-size } (preferencias.ts); todo en rem */
+/* Base: tamaÃ±o de texto controlado por html { font-size } (preferencias.ts); todo en rem */
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
@@ -42,7 +42,7 @@ fieldset {
   outline-offset: 3px;
 }
 
-/* Objetivos táctiles mínimos 44x44 px (2.75rem) */
+/* Objetivos tÃ¡ctiles mÃ­nimos 44x44 px (2.75rem) */
 :where(button, [role="button"], nav a, a.boton, input[type="submit"], input[type="button"]) {
   min-height: 44px;
   min-width: 44px;
@@ -52,7 +52,7 @@ fieldset {
   width: 1.5rem;
   height: 1.5rem;
   flex-shrink: 0;
-  margin: 0.625rem; /* área clicable total ≥ 44 px */
+  margin: 0.625rem; /* Ã¡rea clicable total â‰¥ 44 px */
 }
 
 :where(label:has(> input[type="checkbox"]), label:has(> input[type="radio"])) {
@@ -75,11 +75,11 @@ fieldset {
   }
 }
 
-/* Tema de alto contraste: fondo negro, texto blanco, acentos amarillos (≥ 7:1) */
+/* Tema de alto contraste AAA: solo negro #000, blanco #fff y azul cielo #7dd3fc (> 7:1) */
 html.alto-contraste {
   color-scheme: dark;
-  background: #000;
-  color: #fff;
+  background: #000000;
+  color: #ffffff;
 }
 
 .alto-contraste body,
@@ -94,10 +94,29 @@ html.alto-contraste {
 .alto-contraste fieldset,
 .alto-contraste dialog,
 .alto-contraste details,
-.alto-contraste [class*="bg-"]:not(button):not(a):not(input):not(select):not(textarea) {
-  background-color: #000 !important;
-  color: #fff !important;
-  border-color: #fff !important;
+.alto-contraste ul,
+.alto-contraste ol,
+.alto-contraste li,
+.alto-contraste [class*="bg-"]:not(button):not(a):not(input):not(select):not(textarea),
+.alto-contraste [class*="border-"]:not(button):not(a):not(input):not(select):not(textarea) {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Bordes de cabecera, nav, tarjetas y avisos de colores */
+.alto-contraste header,
+.alto-contraste nav,
+.alto-contraste footer,
+.alto-contraste [class*="border-"]:not(button):not(a):not(input):not(select):not(textarea),
+.alto-contraste [class*="rounded"]:not(button):not(a):not(input):not(select):not(textarea):not(svg) {
+  border-color: #7dd3fc !important;
+}
+
+.alto-contraste [class*="rounded"][class*="bg-"]:not(button):not(a):not(input):not(select):not(textarea),
+.alto-contraste [class*="rounded"][class*="border"]:not(button):not(a):not(input):not(select):not(textarea) {
+  border-width: 2px !important;
+  border-style: solid !important;
+  border-color: #7dd3fc !important;
 }
 
 .alto-contraste h1,
@@ -105,97 +124,144 @@ html.alto-contraste {
 .alto-contraste h3,
 .alto-contraste h4,
 .alto-contraste p,
-.alto-contraste li,
 .alto-contraste label,
 .alto-contraste legend,
 .alto-contraste span,
 .alto-contraste dt,
 .alto-contraste dd,
+.alto-contraste small,
 .alto-contraste div,
-.alto-contraste small {
-  color: #fff !important;
+.alto-contraste [class*="text-"]:not(a):not(button):not(svg) {
+  color: #ffffff !important;
 }
 
-.alto-contraste a {
-  color: #ffff00 !important;
-  text-decoration: underline;
-  background-color: transparent !important;
-}
-
+.alto-contraste a,
 .alto-contraste a:visited {
-  color: #ffd966 !important;
+  color: #7dd3fc !important;
+  text-decoration: underline;
+  background-color: #000000 !important;
+}
+
+.alto-contraste nav a {
+  border: 2px solid #7dd3fc !important;
 }
 
 .alto-contraste button,
 .alto-contraste [role="button"] {
-  background-color: #000 !important;
-  color: #ffff00 !important;
-  border: 2px solid #ffff00 !important;
-  --tw-ring-color: #ffff00 !important;
+  background-color: #000000 !important;
+  color: #7dd3fc !important;
+  border: 2px solid #7dd3fc !important;
+  --tw-ring-color: #7dd3fc !important;
+  --tw-ring-shadow: 0 0 #0000 !important;
 }
 
 .alto-contraste button:hover:not(:disabled),
 .alto-contraste [role="button"]:hover,
+.alto-contraste a:hover {
+  background-color: #7dd3fc !important;
+  color: #000000 !important;
+}
+
+/* Activos y pulsados: fondo azul, texto negro, negrita */
 .alto-contraste button[aria-pressed="true"],
 .alto-contraste a[aria-current="page"],
-.alto-contraste button[aria-current="page"] {
-  background-color: #ffff00 !important;
-  color: #000 !important;
+.alto-contraste button[aria-current="page"],
+.alto-contraste button:hover:not(:disabled) *,
+.alto-contraste a:hover *,
+.alto-contraste button[aria-pressed="true"] *,
+.alto-contraste a[aria-current="page"] *,
+.alto-contraste button[aria-current="page"] * {
+  background-color: #7dd3fc !important;
+  color: #000000 !important;
+  font-weight: 700 !important;
+}
+
+.alto-contraste a[aria-current="page"],
+.alto-contraste button[aria-pressed="true"] {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
 }
 
 .alto-contraste button:disabled {
-  color: #cccccc !important;
-  border-color: #cccccc !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+  border-style: dashed !important;
   opacity: 1 !important;
 }
 
 .alto-contraste input,
 .alto-contraste select,
 .alto-contraste textarea {
-  background-color: #000 !important;
-  color: #fff !important;
-  border: 2px solid #fff !important;
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border: 2px solid #ffffff !important;
 }
 
 .alto-contraste input::placeholder,
 .alto-contraste textarea::placeholder {
-  color: #d9d9d9 !important;
+  color: #ffffff !important;
+  opacity: 0.85;
 }
 
 .alto-contraste input[type="checkbox"],
 .alto-contraste input[type="radio"] {
-  accent-color: #ffff00;
+  accent-color: #7dd3fc;
 }
 
 .alto-contraste [aria-invalid="true"] {
-  border-color: #ffff00 !important;
-  border-style: dashed !important;
+  border: 2px dashed #7dd3fc !important;
 }
 
 .alto-contraste [role="alert"],
-.alto-contraste [role="status"] {
-  border: 2px solid #ffff00;
+.alto-contraste [role="alert"] * {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+.alto-contraste [role="alert"],
+.alto-contraste [role="status"]:not(.sr-only) {
+  border: 2px solid #7dd3fc !important;
 }
 
 .alto-contraste table,
 .alto-contraste th,
 .alto-contraste td,
-.alto-contraste tr {
-  background-color: #000 !important;
-  color: #fff !important;
-  border: 1px solid #fff !important;
+.alto-contraste tr,
+.alto-contraste thead,
+.alto-contraste tbody {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border: 1px solid #7dd3fc !important;
 }
 
 .alto-contraste th {
-  color: #ffff00 !important;
+  color: #7dd3fc !important;
 }
 
 .alto-contraste hr {
-  border-color: #fff !important;
+  border-color: #7dd3fc !important;
+}
+
+/* Iconos: heredan color claro; nunca oscuros ni invisibles */
+.alto-contraste svg {
+  color: #7dd3fc !important;
+  stroke: currentColor;
+  background: transparent !important;
+}
+
+.alto-contraste svg:not([fill="none"]):not([stroke]):not(.lucide) {
+  fill: currentColor;
+}
+
+.alto-contraste button[aria-pressed="true"] svg,
+.alto-contraste a[aria-current="page"] svg,
+.alto-contraste button:hover:not(:disabled) svg,
+.alto-contraste a:hover svg {
+  color: #000000 !important;
 }
 
 .alto-contraste :focus-visible {
-  outline: 3px solid #ffff00;
+  outline: 3px solid #7dd3fc !important;
   outline-offset: 3px;
-  box-shadow: 0 0 0 6px #000;
+  box-shadow: 0 0 0 6px #000000;
 }
